@@ -1313,6 +1313,27 @@ button {
   text-decoration-color: var(--accent);
 }
 
+/* The reviewer-facing English summary reads as a boxed paragraph so the
+   policy's Gmail promises are visible in one glance. */
+.gmail-en-summary {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--card);
+  color: var(--ink-soft) !important;
+  font-size: 13px !important;
+  line-height: 1.8;
+}
+
+.gmail-en-summary strong {
+  color: var(--ink);
+}
+
+.gmail-en-summary code {
+  font-size: 12px;
+}
+
 .doc-lead {
   color: var(--ink) !important;
   font-size: 17px !important;

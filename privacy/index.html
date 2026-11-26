@@ -134,7 +134,7 @@
             <h2>Gmail 与 Google 用户数据</h2>
             <p class="doc-lead">「来信」扩展支持用 Google 账号登录 Gmail。这一节按 Google API 服务用户数据政策的要求，逐项说明扩展如何请求、使用、存储与保护 Google 用户数据。</p>
             <ul>
-              <li><strong>应用身份</strong>：OAuth 客户端与同意屏幕以 MyPaste（应用名 MyPaste）注册，属于独立桌面客户端，授权码经 PKCE 换取，重定向到本机回环地址（127.0.0.1），授权后不经过任何第三方服务器。</li>
+              <li><strong>应用身份</strong>：OAuth 客户端与同意屏幕以 MyPaste（应用名 MyPaste）注册，属于独立桌面客户端，授权码经 PKCE 换取，重定向到本机回环地址（127.0.0.1），授权后不经过任何第三方服务器。发起登录的功能是「来信」（com.mypaste.mail），它是 MyPaste 的邮件阅读扩展。</li>
               <li><strong>请求的权限范围</strong>：只请求 <code>https://mail.google.com/</code> 一个范围，用于经 IMAP（XOAUTH2）读取你邮箱里的信件。不请求联系人、日历、云端硬盘或其他任何 Google API 权限。</li>
               <li><strong>使用目的</strong>：你明确添加一个 Gmail 账户后，扩展按你打开的页面拉取最近的信件列表与正文，供你在 MyPaste 的设置窗口里阅读；标记已读、标星、稍后只写入邮箱本身或本机标记，不会改动、删除或转发你的邮件。</li>
               <li><strong>不转移、不出售</strong>：不把 Google 用户数据转移到任何第三方，不出售，也不用它训练任何通用或针对性的 AI / 机器学习模型，更不会用于生成、传播任何未经当事人同意的私密图像（AI NCII）。</li>
@@ -145,7 +145,8 @@
               <li><strong>撤销与删除</strong>：随时可以在 <a href="https://myaccount.google.com/permissions">Google 账号安全设置 ↗</a> 撤销授权，或在「来信」的账户页删除账户——两者都会使令牌失效；扩展侧不会保留任何副本。</li>
               <li><strong>人类可读的隐私政策</strong>：本页即是该 OAuth 客户端登记的隐私政策；它对 Gmail 功能同样生效，并且长期公开、不做定向投放。</li>
             </ul>
-            <p>Gmail 由 Google 提供，Google 对其服务自身的隐私处理有自己的政策；本节只约束 MyPaste 侧的请求与使用。</p>
+            <p>Gmail 由 Google 提供，Google 对其服务自身的隐私处理有自己的政策；本节只约束 MyPaste 侧的请求与使用。本节全部承诺同样以英文摘要写在服务条款的 Google 一节中；对本文内容有疑问，请通过页脚的「联系我们」（GitHub Issues，公开）联系，我们会在合理时间内回复。</p>
+            <p class="gmail-en-summary" lang="en"><strong>English summary.</strong> MyPaste is a local-first macOS clipboard manager; its mail extension ("来信", com.mypaste.mail) reads your Gmail inbox over IMAP after you explicitly add an account. We request only the <code>https://mail.google.com/</code> scope. We do not sell, share, or transfer Google user data to third parties, do not use it for advertising, do not use it to train generalized or targeted AI or machine-learning models, and never use it to generate or distribute non-consensual intimate imagery (AI NCII). Google user data is shown only to you, the account holder. Access and refresh tokens are stored in the extension's private storage inside the MyPaste data directory and are deleted when you remove the account or uninstall; message bodies are read on open and never cached to disk. You can revoke access any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. This page is the privacy policy registered with the OAuth client, hosted at https://mypaste.whoops.space/privacy/.</p>
           </section>
 
           <section class="doc-section" id="extensions">
@@ -199,7 +200,7 @@
             <span class="section-index">10 / Changes</span>
             <h2>变更与联系</h2>
             <p class="doc-lead">政策更新时，本页会同步修改并更新顶部日期；重大变化另外在发布说明里写明。</p>
-            <p>对这份政策有疑问，或发现实现与描述不一致，请在 <a href="https://github.com/mypaste/mypaste-website/issues">GitHub Issues ↗</a> 提出。本站与应用的实现说明见 <a href="../docs/">开发者文档</a>。</p>
+            <p>对这份政策有疑问，或发现实现与描述不一致，请在 <a href="https://github.com/mypaste/mypaste-website/issues">GitHub Issues ↗</a> 提出（公开、无需登录），我们会在合理时间内回应；也可以写信到 <a href="mailto:support@whoops.space">support@whoops.space</a>。本站与应用的实现说明见 <a href="../docs/">开发者文档</a>。</p>
             <div class="doc-next">
               <p>继续阅读：使用 MyPaste 的约定与责任边界。</p>
               <a class="text-link" href="../terms/">服务条款 <svg class="icon"><use href="#i-arrow" /></svg></a>
