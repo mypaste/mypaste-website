@@ -2,7 +2,6 @@ export type ExtensionKind = "ui" | "command";
 
 export type ExtensionCategory =
   | "编辑与排版"
-  | "格式工具"
   | "数据与管理"
   | "效率工具";
 
@@ -42,14 +41,6 @@ export const extensions: SiteExtension[] = [
   { id: "com.mypaste.boards", name: "看板", version: "2.2.0", kind: "command", description: "新建、编辑、删除看板与成员关系并导出看板；数据、导出对话框与写入都由宿主完成。", summary: "管理看板与成员关系，数据写入由宿主负责。", category: "数据与管理", tag: "看板", official: true },
   { id: "com.mypaste.backup-scheduler", name: "自动备份", version: "2.1.0", kind: "command", description: "触发一次自动备份并读取排程摘要；排程、轮换与归档写入都由宿主完成。", summary: "触发自动备份并查看排程摘要。", category: "数据与管理", tag: "备份", official: true },
   { id: "com.mypaste.history-cleanup", name: "清空历史", version: "1.1.0", kind: "command", description: "清空普通历史，或连同固定项一起清空；选项、原生确认、保留规则与删除都由宿主完成。", summary: "在宿主原生确认与保留规则下清理历史。", category: "数据与管理", tag: "清理", official: true },
-  { id: "mypaste.format-json", name: "JSON Format", version: "3.0.2", kind: "command", description: "使用本机 Python 标准库保守格式化 JSON；缩进可在扩展设置里调整，失败时保留原文。", summary: "使用本机 Python 标准库保守格式化 JSON，失败时保留原文。", category: "格式工具", tag: "JSON", official: false },
-  { id: "mypaste.format-go", name: "Go Format", version: "3.0.2", kind: "command", description: "使用本机可用工具格式化 Go；依赖缺失或语法错误时保留原文。", summary: "调用本机可用工具格式化 Go，失败时保留原文。", category: "格式工具", tag: "Go", official: false },
-  { id: "mypaste.format-html", name: "Html Format", version: "3.0.2", kind: "command", description: "使用本机可用工具格式化 Html；依赖缺失或语法错误时保留原文。", summary: "调用本机可用工具格式化 HTML，失败时保留原文。", category: "格式工具", tag: "HTML", official: false },
-  { id: "mypaste.format-javascript", name: "JavaScript Format", version: "3.0.2", kind: "command", description: "使用本机可用工具格式化 JavaScript；依赖缺失或语法错误时保留原文。", summary: "调用本机可用工具格式化 JavaScript，失败时保留原文。", category: "格式工具", tag: "JS", official: false },
-  { id: "mypaste.format-php", name: "Php Format", version: "3.0.2", kind: "command", description: "使用本机可用工具格式化 Php；依赖缺失或语法错误时保留原文。", summary: "调用本机可用工具格式化 PHP，失败时保留原文。", category: "格式工具", tag: "PHP", official: false },
-  { id: "mypaste.format-python", name: "Python Format", version: "3.0.2", kind: "command", description: "使用本机可用工具格式化 Python；依赖缺失或语法错误时保留原文。", summary: "调用本机可用工具格式化 Python，失败时保留原文。", category: "格式工具", tag: "Python", official: false },
-  { id: "mypaste.format-rust", name: "Rust Format", version: "3.0.2", kind: "command", description: "使用本机可用工具格式化 Rust；依赖缺失或语法错误时保留原文。", summary: "调用本机可用工具格式化 Rust，失败时保留原文。", category: "格式工具", tag: "Rust", official: false },
-  { id: "mypaste.format-typescript", name: "TypeScript Format", version: "3.0.2", kind: "command", description: "使用本机可用工具格式化 TypeScript；依赖缺失或语法错误时保留原文。", summary: "调用本机可用工具格式化 TypeScript，失败时保留原文。", category: "格式工具", tag: "TS", official: false },
   { id: "com.mypaste.hosts", name: "Hosts", version: "1.2.0", kind: "ui", description: "在设置窗口里管理 /etc/hosts：按文件里的注释分组查看条目，启用或停用、新增与删除地址和主机名，写入前自动保留上一份，每次写入的版本都能在页面里翻看并恢复。读取、解析与拼回都在扩展自己的进程里完成；写入先用你的权限，系统不允许时由 macOS 弹出一次管理员授权，文件始终是本机这一份，不经过网络。", summary: "在本机管理 /etc/hosts 条目，写入前自动备份并可翻看恢复。", category: "数据与管理", tag: "Hosts", official: true },
   { id: "com.mypaste.data-stats", name: "数据统计", version: "1.0.4", kind: "ui", description: "按内容类型、来源与时间统计当前数据；页面只读取宿主聚合后的计数，不读取条目正文。", summary: "按内容类型、来源与时间读取宿主聚合后的计数。", category: "数据与管理", tag: "统计", official: true },
   { id: "com.mypaste.translate", name: "翻译对照", version: "1.6.0", kind: "ui", description: "把一条外文条目排成对照阅读：每段原文下方给出译文并保留段落；点单词弹出释义卡片。服务在顶部切换：Google 翻译（translate.googleapis.com）、MyMemory（api.mymemory.translated.net）、Bilibili Index-Translate、DeepSeek（api.deepseek.com），以及地址与模型由你填写的 OpenAI 兼容与 Claude 兼容（地址可填 https 或内网 http，密钥由宿主保管）；音标与词性从有道词典（dict.youdao.com）补齐。", summary: "外文条目逐段对照阅读，可切换多个翻译服务并点词查释义。", category: "效率工具", tag: "翻译", official: true },
@@ -63,7 +54,6 @@ export const catalogDate = "2026-11-20";
 export const categories: Array<"全部" | ExtensionCategory> = [
   "全部",
   "编辑与排版",
-  "格式工具",
   "数据与管理",
   "效率工具",
 ];

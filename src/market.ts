@@ -138,7 +138,7 @@ function openDetails(id: string): void {
       <div><span class="eyebrow is-plain">Extension detail</span><h2>${escapeHtml(item.name)}</h2><div class="dialog-id">${escapeHtml(item.id)}</div></div>
       <button class="dialog-close" id="dialog-close" type="button" aria-label="关闭详情"><svg class="icon" aria-hidden="true"><use href="#i-x" /></svg></button>
     </div>
-    <div class="dialog-meta"><span class="tag tag-strong">v${escapeHtml(item.version)}</span><span class="tag">${item.kind === "ui" ? "Surface · ui" : "Command"}</span><span class="tag">${escapeHtml(item.category)}</span><span class="tag">${item.official ? "官方包" : "格式工具"}</span></div>
+    <div class="dialog-meta"><span class="tag tag-strong">v${escapeHtml(item.version)}</span><span class="tag">${item.kind === "ui" ? "Surface · ui" : "Command"}</span><span class="tag">${escapeHtml(item.category)}</span><span class="tag">${item.official ? "官方包" : "第三方包"}</span></div>
     <p class="dialog-description">${escapeHtml(item.description)}</p>
     <div class="dialog-actions"><a class="button" href="../docs/#quickstart">阅读协议</a><a class="button button-primary" href="../#start">了解安装流程 <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right" /></svg></a></div>
     <p class="dialog-hint">网页只展示发布索引；实际下载、内容摘要校验和安装都由 MyPaste 宿主完成。</p>`;
